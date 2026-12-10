@@ -59,7 +59,7 @@ _\*My opinion; citation needed_
 ### You'll get the most out of this if you:
 
 - Know the fundamentals of front-end development and JavaScript;
-- Have at least a basic understanding of Svelte already. (You can probably follow along regardless, but I'd recommend the [Svelte tutorial](https://svelte.dev/tutorial/basics) first if you're brand-new);
+- Have at least a basic understanding of Svelte already. (You can probably follow along regardless, but I'd recommend the [Svelte tutorial](https://svelte.dev/tutorial/svelte/welcome-to-svelte) first if you're brand-new);
 - Know the basics of both [Markdown](https://www.markdowntutorial.com/) and [Sass](https://sass-lang.com/);
 - Understand the basics of fetching JSON from an API; and
 - Know how to install packages with [npm](https://www.npmjs.com/), and have npm installed already.
